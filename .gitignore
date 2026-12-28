@@ -1,0 +1,27 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive files
+*.tfvars
+*.pem
+*.key
+.env
+.env.*
+
+# Allow example variable files
+!*.tfvars.example
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
